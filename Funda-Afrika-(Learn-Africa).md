@@ -14,7 +14,7 @@ Student username: stud2
 
 Student password: X-stud2020
 
-Direct Link to the quiz: http://35.231.32.98/mod/quiz/view.php?id=10
+Direct link to the quiz: http://35.231.32.98/mod/quiz/view.php?id=10
 
 Youtube link: https://youtu.be/LkM0ObOA2K0
 
