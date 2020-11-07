@@ -6,7 +6,7 @@ I have used my former high school for this project, Xolani Senior Secondary Scho
 
 During this new decade, let's take education directly to the African masses and specifically, _the African child_. **Funda Afrika! Learn Africa!**
 
-### Details of the LMS:
+### Details for accessing the project:
 
 URL: http://35.231.32.98
 
