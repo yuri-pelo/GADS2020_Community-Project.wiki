@@ -2,7 +2,9 @@
 
 ## Xolani Senior Secondary School
 
-The LMS is used by the school to assist Grade 12 teachers and students to remotely teach and learn respectively.
+The LMS is used by the school to assist Grade 12 teachers and students to remotely teach and learn respectively. Remote teaching and online learning might help Africa deliver education beyond urban areas and reach rural areas where it is mostly needed. This might also help address the infrastructure problem that exists in many parts of Africa. In this new decade, let's take education directly to the African child. 
+
+Funda Afrika! Learn Africa! 
 
 ### Details of the LMS:
 
