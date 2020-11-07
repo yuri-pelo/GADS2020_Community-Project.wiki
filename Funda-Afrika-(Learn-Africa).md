@@ -4,7 +4,7 @@
 
 I have used my former high school for this project, Xolani Senior Secondary School and they gave me their consent. The LMS solution is aimed at Grade 12 teachers and students to remotely teach and learn, respectively. Remote teaching and online learning can help Africa deliver education beyond urban areas and reach remote and rural areas, where it is mostly needed. Online learning solutions can also help address the schools' infrastructure problem that exists in many parts of Africa. 
 
-In this new decade, let's take education directly to the African masses and specifically, _**the African child**_. **Funda Afrika! Learn Africa!**
+During this new decade, let's take education directly to the African masses and specifically, _the African child_. **Funda Afrika! Learn Africa!**
 
 ### Details of the LMS:
 
