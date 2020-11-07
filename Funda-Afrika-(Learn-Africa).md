@@ -16,5 +16,7 @@ Student password: X-stud2020
 
 Direct Link to the quiz: http://35.231.32.98/mod/quiz/view.php?id=10
 
-Youtube link: https://youtu.be/LkM0ObOA2K0 
+Youtube link: https://youtu.be/LkM0ObOA2K0
+
+Login as student and explore the features of the LMS.
 
