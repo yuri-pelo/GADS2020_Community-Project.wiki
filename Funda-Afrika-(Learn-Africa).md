@@ -13,7 +13,7 @@ URL: http://35.231.32.98
 ### Student
 
 Student username: stud1
-Student username: stud2
+<p>Student username: stud2</p>
 Student password: X-stud2020
 
 ### Parent
