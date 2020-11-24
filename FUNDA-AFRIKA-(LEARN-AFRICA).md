@@ -1,6 +1,6 @@
 ## Learning Management System (LMS) - Moodle
 
-### 1. Community Project - Ability to teach teach students remotely
+#### 1. Community Project - Ability to teach teach students remotely
 
 I have used my former high school for this project, Xolani Senior Secondary School and they gave me their consent. The LMS solution is aimed at school (Grade 12) teachers and students to teach and learn remotely, respectively. Remote teaching and online learning can help Africa deliver education beyond urban areas and reach remote and rural areas, where it is mostly needed. The LMS is a suitable learning solution for the Covid19 pandemic. 
 
@@ -36,6 +36,7 @@ Login as a district official to view certain information, such as activity repor
 
 Youtube link: https://youtu.be/LkM0ObOA2K0
 Presentation: 
+
 
 
 
