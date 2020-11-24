@@ -2,11 +2,11 @@
 
 ### 1. Learning Management System (LMS) - Moodle
 
-I have used my former high school for this project, Xolani Senior Secondary School and they gave me their consent. The LMS solution is aimed at school (Grade 12) teachers and students to teach and learn remotely, respectively. Remote teaching and online learning can help Africa deliver education beyond urban areas and reach remote and rural areas, where it is mostly needed. The LMS is a suitable learning solution for the Covid19 pandemic. 
+I have used my former high school for this project, Xolani Senior Secondary School and they gave me their consent. The LMS solution is aimed at school (Grade 12) teachers and students to teach and learn remotely. Remote teaching and online learning can help Africa deliver education beyond urban areas and reach remote and rural areas, where it is mostly needed. The LMS is a suitable learning solution for the Covid19 pandemic. 
 
-Open Source and Free online learning solutions (such as Moodle) and access to resources provided by Google Cloud Platform can help address the schools' infrastructure problem that exists in many parts of Africa. 
+Open Source and Free online learning solutions (such as Moodle) and access to resources provided by Google Cloud Platform could solve the schools' infrastructure problem that exists in many parts of Africa. 
 
-The name of the project is Funda Afrika. 'Funda' means 'learn' in several African Nguni speaking languages such Xhosa, Zulu, Swati, Ndebele. With sufficient dedication Moodle can also be [translated](https://lang.moodle.org/){:target="_blank"} to African languages. 
+The name of the project is Funda Afrika. 'Funda' means 'learn' in several African Nguni languages such Xhosa and Zulu. Moodle can also be [translated](https://lang.moodle.org/){:target="_blank"} to African languages. 
 
 During this new decade, let's take education directly to the African masses and specifically, _the African child_. **Funda Afrika! Learn Africa!**
 
@@ -35,7 +35,7 @@ Student password: X-district2020<br>
 
 Login as a district official to view certain information, such as activity reports, grades of learners from a local school.
 
-### 3. Other Details
+### 3. More Information
 
 YouTube Video: https://youtu.be/LkM0ObOA2K0
 
