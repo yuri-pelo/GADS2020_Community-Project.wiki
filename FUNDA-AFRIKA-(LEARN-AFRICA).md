@@ -6,7 +6,7 @@ I have used my former high school for this project, Xolani Senior Secondary Scho
 
 Open Source and Free online learning solutions (such as Moodle) and access to resources provided by Google Cloud Platform can help address the schools' infrastructure problem that exists in many parts of Africa. 
 
-The name of the project is Funda Afrika. 'Funda' means learn in several African Nguni speaking languages such Xhosa, Zulu, Swati, Ndebele. With sufficient dedication Moodle can also be [translated](https://lang.moodle.org/) to African languages. 
+The name of the project is Funda Afrika. 'Funda' means 'learn' in several African Nguni speaking languages such Xhosa, Zulu, Swati, Ndebele. With sufficient dedication Moodle can also be [translated](https://lang.moodle.org/) to African languages. 
 
 During this new decade, let's take education directly to the African masses and specifically, _the African child_. **Funda Afrika! Learn Africa!**
 
