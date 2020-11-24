@@ -37,6 +37,6 @@ Login as a district official to view certain information, such as activity repor
 
 ### 3. Other Details
 
-YouTube link: https://youtu.be/LkM0ObOA2K0
+YouTube Video: https://youtu.be/LkM0ObOA2K0
 
-Presentation: [GADS2020 Community Project](https://docs.google.com/presentation/d/e/2PACX-1vSFoWUpUwaMcHA0QvRa9XbLe9PqEaqCpJfbgvT2UichssWxey41tBg8FXGbgJZhVq3IxdHSyrCL_9Gv/pub?start=false&loop=false&delayms=3000)
+Presentation: [GADS2020 Community Project Presentation](https://docs.google.com/presentation/d/e/2PACX-1vSFoWUpUwaMcHA0QvRa9XbLe9PqEaqCpJfbgvT2UichssWxey41tBg8FXGbgJZhVq3IxdHSyrCL_9Gv/pub?start=false&loop=false&delayms=3000)
