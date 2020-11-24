@@ -28,14 +28,14 @@ Login as a parent to to view certain information, such as activity reports, grad
 
 #### District
 
-Student username: district1
-Student password: X-district2020
-Login as a district official to view certain information, such as activity reports about learners from a local school.
+<p>Student username: district1</p>
+<p>Student password: X-district2020</p>
+<p>Login as a district official to view certain information, such as activity reports about learners from a local school.</p>
 
 ### 3. Other Details
 
 <p>Youtube link: https://youtu.be/LkM0ObOA2K0</p>
-Presentation: [GADS2020 Community Project](https://docs.google.com/presentation/d/e/2PACX-1vSFoWUpUwaMcHA0QvRa9XbLe9PqEaqCpJfbgvT2UichssWxey41tBg8FXGbgJZhVq3IxdHSyrCL_9Gv/pub?start=true&loop=false&delayms=3000)
+<p>Presentation: [GADS2020 Community Project](https://docs.google.com/presentation/d/e/2PACX-1vSFoWUpUwaMcHA0QvRa9XbLe9PqEaqCpJfbgvT2UichssWxey41tBg8FXGbgJZhVq3IxdHSyrCL_9Gv/pub?start=true&loop=false&delayms=3000)</p>
 
 
 
