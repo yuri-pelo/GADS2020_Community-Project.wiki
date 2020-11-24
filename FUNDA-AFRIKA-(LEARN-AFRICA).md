@@ -1,4 +1,4 @@
-# GADS2020 Community Project - Ability to teach teach students remotely
+## GADS2020 Community Project - Ability to teach teach students remotely
 
 ### 1. Learning Management System (LMS) - Moodle
 
