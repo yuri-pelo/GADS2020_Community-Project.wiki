@@ -6,15 +6,26 @@ I have used my former high school for this project, Xolani Senior Secondary Scho
 
 During this new decade, let's take education directly to the African masses and specifically, _the African child_. **Funda Afrika! Learn Africa!**
 
-### Details for accessing the project:
+## Details for accessing the project:
 
 URL: http://35.231.32.98
 
-Student username: stud2
+### Student
 
+Student username: stud1
+Student username: stud2
 Student password: X-stud2020
 
-Direct link to the quiz: http://35.231.32.98/mod/quiz/view.php?id=10
+### Parent
+
+Student username: parent1
+Student password: X-parent2020
+
+### District
+1. District
+
+Student username: district1
+Student password: X-district2020
 
 Youtube link: https://youtu.be/LkM0ObOA2K0
 
