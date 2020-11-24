@@ -17,7 +17,7 @@ URL: http://35.231.32.98
 #### Student
 
 Student username: stud1 <b><i>OR </i></b>stud2<br>
-Student password: X-stud2020
+Student password: X-stud2020<br>
 Login as a student, and among others, explore the course, edit profile, chat, post blog and forum entries, take assessments and view activity reports and grades.
 
 #### Parent
