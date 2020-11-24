@@ -16,22 +16,22 @@ URL: http://35.231.32.98
 
 ### Student
 
-<p>Student username: stud1 </p>
-<p>Student username: 
-Student password: X-stud2020
+<p>Student username: stud1 <b><i>OR</i></b>stud2</p>
+<p>Student password: X-stud2020</p>
+Login as a student, and among others, explore the course, edit profile, chat, post blog and forum entries, take assessments and view activity reports and grades.
 
 ### Parent
 
-Student username: parent1
-Student password: X-parent2020
+<p>Student username: parent1</p>
+<p>Student password: X-parent2020</p>
+Login as a parent to to view certain information, such as activity reports, grades, blog entries and forum posts, about your children.
 
 ### District
-1. District
 
 Student username: district1
 Student password: X-district2020
 
 Youtube link: https://youtu.be/LkM0ObOA2K0
 
-Login as a student and explore the features of the LMS.
+
 
