@@ -16,22 +16,22 @@ URL: http://35.231.32.98
 
 #### Student
 
-Student username: stud1 <b><i>OR </i></b>stud2<br>
-Student password: X-stud2020<br>
+Username: stud1 <b><i>OR </i></b>stud2<br>
+Password: X-stud2020<br>
 
 Login as a student, and among others, explore the course, edit profile, chat, post blog and forum entries, take assessments and view activity reports and grades.
 
 #### Parent
 
-Student username: parent1<br>
-Student password: X-parent2020<br>
+Username: parent1<br>
+Password: X-parent2020<br>
 
 Login as a parent to view certain information, such as activity reports, grades, blog entries and forum posts, about your children.
 
 #### District
 
-Student username: district1<br>
-Student password: X-district2020<br>
+Username: district1<br>
+Password: X-district2020<br>
 
 Login as a district official to view certain information, such as activity reports, grades of learners from a local school.
 
